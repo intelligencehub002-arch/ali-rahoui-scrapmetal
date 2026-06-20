@@ -1,0 +1,8 @@
+{
+  "name": "ScrapMetal: Rogue Protocol",
+  "description": "A high-octane cyberpunk arena shooter where you fight waves of rogue AI robots using a massive arsenal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
